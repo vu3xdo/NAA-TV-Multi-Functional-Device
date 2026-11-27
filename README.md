@@ -145,12 +145,8 @@ Actively being refined, with additional improvements and features planned.
 ## Circuit Diagram
 
 The NAA TV project includes circuit documentation and hardware pin mapping.
-
-![NAA TV Circuit Diagram](NAA_TV_Circuit.svg)
-
-- [KiCad Schematic](NAA_TV_Circuit.kicad_sch)
-- [Pin Mapping Table](NAA_TV_Pin_Map.csv)
-- [Circuit Documentation](README_CIRCUIT.md)
+.
+NAA_TV_skt.png
 
 ## Author
 
