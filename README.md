@@ -146,7 +146,7 @@ Actively being refined, with additional improvements and features planned.
 
 The NAA TV project includes circuit documentation and hardware pin mapping.
 .
-NAA_TV_skt.png
+[Click here to view the Schematic](NAA_TV_skt.png)
 
 ## Author
 
